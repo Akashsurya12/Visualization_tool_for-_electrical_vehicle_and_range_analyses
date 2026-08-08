@@ -1,0 +1,6 @@
+# Ignore node modules and OS files
+Project Development Phase/backend/node_modules/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
